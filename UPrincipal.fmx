@@ -1,0 +1,135 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Consulta cnpj'
+  ClientHeight = 566
+  ClientWidth = 803
+  Fill.Kind = Solid
+  StyleBook = StyleBook1
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object back: TPanel
+    Align = Contents
+    HitTest = False
+    Size.Width = 803.00000000000000000
+    Size.Height = 566.00000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object top: TPanel
+      Align = Top
+      HitTest = False
+      Size.Width = 803.00000000000000000
+      Size.Height = 41.00000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      object Label1: TLabel
+        Align = Center
+        StyledSettings = [Family, Style, FontColor]
+        Size.Width = 198.00000000000000000
+        Size.Height = 17.00000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.00000000000000000
+        Text = 'Consulta CNPJ via API'
+        TabOrder = 0
+      end
+    end
+    object topCNPJ: TPanel
+      Align = Top
+      HitTest = False
+      Position.Y = 41.00000000000000000
+      Size.Width = 803.00000000000000000
+      Size.Height = 72.00000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      object Panel1: TPanel
+        Align = Left
+        HitTest = False
+        Size.Width = 481.00000000000000000
+        Size.Height = 72.00000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'Panel2Style1'
+        TabOrder = 1
+        object Panel3: TPanel
+          Align = Right
+          HitTest = False
+          Position.X = 264.00000000000000000
+          Size.Width = 217.00000000000000000
+          Size.Height = 72.00000000000000000
+          Size.PlatformDefault = False
+          StyleLookup = 'Panel2Style1'
+          TabOrder = 0
+          object Edit1: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            Align = Center
+            TabOrder = 0
+            Size.Width = 193.00000000000000000
+            Size.Height = 32.00000000000000000
+            Size.PlatformDefault = False
+          end
+        end
+        object Panel4: TPanel
+          Align = Center
+          Size.Width = 283.00000000000000000
+          Size.Height = 60.00000000000000000
+          Size.PlatformDefault = False
+          StyleLookup = 'Panel2Style1'
+          TabOrder = 1
+          object Label2: TLabel
+            Align = Center
+            StyledSettings = [Family, Style, FontColor]
+            Size.Width = 264.00000000000000000
+            Size.Height = 41.00000000000000000
+            Size.PlatformDefault = False
+            TextSettings.Font.Size = 20.00000000000000000
+            TextSettings.HorzAlign = Trailing
+            Text = 'Digite o CNPJ:'
+            TabOrder = 0
+          end
+        end
+      end
+      object Panel2: TPanel
+        Align = Right
+        HitTest = False
+        Position.X = 480.00000000000000000
+        Size.Width = 323.00000000000000000
+        Size.Height = 72.00000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'Panel2Style1'
+        TabOrder = 0
+        object bntConsulta: TButton
+          Align = Center
+          Size.Width = 169.00000000000000000
+          Size.Height = 43.00000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 0
+          Text = 'Consultar'
+        end
+      end
+    end
+    object pnDashboard: TPanel
+      Align = Client
+      Size.Width = 803.00000000000000000
+      Size.Height = 453.00000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 3
+    end
+  end
+  object StyleBook1: TStyleBook
+    Styles = <
+      item
+      end
+      item
+        Platform = 'Windows 11 Desktop'
+        ResourcesBin = {
+          464D585F5354594C4520322E3501060C50616E656C325374796C653103AC0000
+          545046300A5452656374616E676C6500095374796C654E616D65060C50616E65
+          6C325374796C653105416C69676E070643656E7465720A46696C6C2E436F6C6F
+          7207097846464630463046300748697454657374080A53697A652E5769647468
+          0500000000000080A107400B53697A652E486569676874050000000000000090
+          05401453697A652E506C6174666F726D44656661756C74080B5374726F6B652E
+          4B696E6407044E6F6E650000}
+      end>
+  end
+end
